@@ -1,0 +1,10 @@
+.venv/
+.omc/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+node_modules/
+.pytest_cache/
+*.log
+.coverage
